@@ -1,0 +1,22 @@
+# SWRS Extractor - AI Model Configuration
+# Copy this file to config.yaml and fill in your values
+#
+# Supports any OpenAI API compatible endpoint:
+#   - OpenAI: https://api.openai.com/v1
+#   - Claude via proxy: your gateway URL
+#   - Local model (Ollama): http://localhost:11434/v1
+#   - vLLM: http://localhost:8000/v1
+
+name: SWRS Extractor Config
+version: 1.0.0
+schema: v1
+models:
+- name: my-model
+  provider: openai
+  model: YOUR_MODEL_NAME_HERE
+  apiBase: YOUR_API_BASE_URL_HERE
+  apiKey: YOUR_API_KEY_HERE
+  requestOptions:
+    headers:
+      # X-End-User-Id: your-user-id
+      # X-Application-Name: your-app-name
